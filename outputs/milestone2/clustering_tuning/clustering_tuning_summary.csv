@@ -1,0 +1,4 @@
+Algorithm,Parameters,Num_Clusters,Silhouette,Davies_Bouldin,Calinski_Harabasz,Min_Cluster_Size,Max_Cluster_Size,Min_Cluster_Pct,Max_Min_Size_Ratio,Cluster_Sizes,Runtime_Sec,Evaluation_Scope
+Agglomerative,"{""linkage"": ""complete"", ""metric"": ""euclidean"", ""n_clusters"": 2}",2,0.9028850793838501,0.173189184527126,755.4420182778938,4,2996,0.1333,749.0,"[2996, 4]",1.383,Training sample (n=3000)
+KMeans,"{""init"": ""k-means++"", ""n_clusters"": 2, ""n_init"": 20}",2,0.8891839385032654,0.30709780830106576,873.7053924936267,6,2994,0.2,499.0,"[2994, 6]",0.242,Training sample (n=3000)
+GaussianMixture,"{""covariance_type"": ""spherical"", ""n_components"": 2, ""n_init"": 1, ""reg_covar"": 1e-05}",2,0.6629496812820435,1.563496301168624,336.52120427941946,53,2947,1.7667,55.6038,"[2947, 53]",0.202,Training sample (n=3000)

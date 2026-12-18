@@ -1,0 +1,13 @@
+Task,Model,Stage,CV_RMSE,Val_MAE,Val_RMSE,Val_R2,Best_Params,CV_ROC_AUC,Val_Accuracy,Val_Precision,Val_Recall,Val_F1,Val_ROC_AUC,Val_PR_AUC
+Regression,Ridge,Baseline,,14.159715416783209,19.62462752015378,0.5890486732650784,{},,,,,,,
+Regression,Ridge,Tuned,20.95265649655452,14.160928509717701,19.624580896089004,0.5890506259338357,"{""model__alpha"": 0.1}",,,,,,,
+Regression,RandomForest,Baseline,,6.447224327217077,11.446115670959506,0.8602010843590214,{},,,,,,,
+Regression,RandomForest,Tuned,13.777558150916846,6.172092980720927,10.886704858727771,0.8735320611982323,"{""model__n_estimators"": 400, ""model__min_samples_leaf"": 1, ""model__max_features"": 0.6, ""model__max_depth"": 28}",,,,,,,
+Regression,XGBoost,Baseline,,8.799726486206055,13.50774980555867,0.805305540561676,{},,,,,,,
+Regression,XGBoost,Tuned,13.173422813415527,7.506092071533203,12.102172757369594,0.8437160849571228,"{""model__subsample"": 0.85, ""model__reg_lambda"": 8.0, ""model__n_estimators"": 500, ""model__max_depth"": 8, ""model__learning_rate"": 0.1, ""model__colsample_bytree"": 1.0}",,,,,,,
+Classification,LogisticRegression,Baseline,,,,,{},,0.845221052631579,0.7708044382801664,0.8960096735187424,0.8287045666356011,0.9495675451090665,0.9532911693407689
+Classification,LogisticRegression,Tuned,,,,,"{""model__class_weight"": null, ""model__C"": 2.0}",0.8617690071719398,0.8446315789473684,0.7698701298701298,0.8960096735187424,0.8281642917015927,0.9496222644623368,0.9533083562552698
+Classification,RandomForest,Baseline,,,,,{},,0.8959157894736842,0.8398394746442904,0.9278516727126159,0.8816545384909996,0.9731851555402719,0.9649628384021702
+Classification,RandomForest,Tuned,,,,,"{""model__n_estimators"": 250, ""model__min_samples_leaf"": 1, ""model__max_features"": ""sqrt"", ""model__max_depth"": null, ""model__class_weight"": ""balanced""}",0.9270259371600208,0.8949894736842106,0.8245675345098724,0.9510278113663845,0.8832943378568087,0.9721933709063173,0.9635142604481022
+Classification,XGBoost,Baseline,,,,,{},,0.8930526315789473,0.8201526187998612,0.95304312777106,0.8816181953765846,0.9796872402689196,0.977450051038268
+Classification,XGBoost,Tuned,,,,,"{""model__subsample"": 0.75, ""model__reg_lambda"": 1.0, ""model__n_estimators"": 500, ""model__min_child_weight"": 1, ""model__max_depth"": 8, ""model__learning_rate"": 0.08, ""model__colsample_bytree"": 0.85}",0.9252984267321281,0.8961684210526316,0.8254494676208762,0.95304312777106,0.8846693480497615,0.9791136345177494,0.9763071466269437

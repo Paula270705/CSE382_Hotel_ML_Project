@@ -1,0 +1,4 @@
+Algorithm,Num_Clusters,Silhouette,Davies_Bouldin,Calinski_Harabasz,Runtime_Sec,Evaluation_Scope
+KMeans,2,0.8891839385032654,0.30709780830106576,873.7053924936267,0.23,Same training sample (n=3000)
+Agglomerative_Ward,2,0.8891839385032654,0.30709780830106576,873.7053924936267,0.64,Same training sample (n=3000)
+GaussianMixture_Diag,2,0.14294672012329102,3.3947468595886052,148.98431840465273,0.04,Same training sample (n=3000)

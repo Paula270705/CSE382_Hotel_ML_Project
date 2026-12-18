@@ -1,0 +1,7 @@
+{
+  "selected_algorithm": "KMeans",
+  "selected_k": 2,
+  "training_rows": 55415,
+  "comparison_sample_rows": 3000,
+  "test_used": false
+}
