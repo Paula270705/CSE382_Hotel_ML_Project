@@ -10,15 +10,15 @@ End-to-end machine learning for City Hotel bookings using **H2.csv only**.
 - **Inference interface:** a Streamlit application for entering booking details and displaying ADR and cancellation predictions.
 
 Repository: https://github.com/Paula270705/CSE382_Hotel_ML_Project  
-Submitted Commit SHA: `<ADD_FINAL_COMMIT_SHA_AFTER_PUSH>`
+Submitted Commit SHA: `122eae4bbe56413b37104e78c5664abc62e15050`
 
 ## Team Members & Contributions
 
 | Name | Student ID | GitHub Username | Main Contributions |
 |---|---|---|---|
 | Paula Hany Youssef Maxemous | 23P0411 | `@Paula270705` | Data loading, EDA, preprocessing pipelines, group-aware splitting, leakage audit |
-| Mariam Gaber Mousa Soliman | 23P0397 | `@<ADD_GITHUB_HANDLE>` | Regression & classification models, hyperparameter tuning, PCA & LDA experiments |
-| John Ashraf Fouad Mikhael Gerges | 24P0355 | `@<ADD_GITHUB_HANDLE>` | Unsupervised clustering, clustering tuning, Streamlit app & live prediction |
+| Mariam Gaber Mousa Soliman | 23P0397 | `` | Regression & classification models, hyperparameter tuning, PCA & LDA experiments |
+| John Ashraf Fouad Mikhael Gerges | 24P0355 | `` | Unsupervised clustering, clustering tuning, Streamlit app & live prediction |
 
 ## 1. Environment Setup
 
